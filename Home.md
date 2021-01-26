@@ -10,6 +10,6 @@ Michael Fornito: https://github.com/samb519/ERAU_EagleWallet/wiki/Michael-Fornit
 
 Joseph Moran: https://github.com/samb519/ERAU_EagleWallet/wiki/Joseph-Moran's-Engineering-Notebook
  
-Daniela Regueira: 
+Daniela Regueira: https://github.com/samb519/ERAU_EagleWallet/wiki/Daniela-Regueira's-Engineering-Notebook
 
 Tyler Wise: 
