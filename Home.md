@@ -8,7 +8,7 @@ William Edwards: https://github.com/samb519/ERAU_EagleWallet/wiki/William-Edward
 
 Michael Fornito: https://github.com/samb519/ERAU_EagleWallet/wiki/Michael-Fornito's-Engineering-Notebook
 
-Joseph Moran:
+Joseph Moran: https://github.com/samb519/ERAU_EagleWallet/wiki/Joseph-Moran's-Engineering-Notebook
  
 Daniela Regueira: 
 
