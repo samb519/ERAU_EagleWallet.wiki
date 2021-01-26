@@ -6,7 +6,7 @@ Samantha Balistreri: https://github.com/samb519/ERAU_EagleWallet/wiki/Samantha-B
 
 William Edwards: https://github.com/samb519/ERAU_EagleWallet/wiki/William-Edwards's-Engineering-Notebook
 
-Michael Fornito: 
+Michael Fornito: https://github.com/samb519/ERAU_EagleWallet/wiki/Michael-Fornito's-Engineering-Notebook
 
 Joseph Moran:
  
