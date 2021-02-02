@@ -1,5 +1,6 @@
 2/2/2021
 * Added stories to scrum board
+* Began assigning some tasks
 
 2/1/2021
 * Downloaded and integrated Git with Android Studio
