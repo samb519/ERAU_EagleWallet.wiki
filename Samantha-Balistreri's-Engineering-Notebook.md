@@ -1,3 +1,6 @@
+2/2/2021
+* Added stories to scrum board
+
 2/1/2021
 * Downloaded and integrated Git with Android Studio
 * Pulled base project from repository and successfully set it up
