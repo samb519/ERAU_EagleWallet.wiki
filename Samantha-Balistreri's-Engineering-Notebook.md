@@ -1,3 +1,8 @@
+2/1/2021
+* Downloaded and integrated Git with Android Studio
+* Pulled base project from repository and successfully set it up
+    * Application running as expected
+
 1/27/2021
 * Completed Securing Android Apps course
 * Added project milestones to scrum board
