@@ -1,3 +1,6 @@
+2/4/2021
+* Helped put together and submit grant application
+
 2/3/2021
 * Full team met to discuss plans going forward
 * Added a few more stories to scrum board
