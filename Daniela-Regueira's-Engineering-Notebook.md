@@ -11,7 +11,6 @@
 1/27/2021
 * Installed android studio
 
-
 1/26/2021
 *Spoke with Office of Undergraduate Research to see if we could compete in the Student Innovation Awards
       * Student Innovation Awards have been cancelled due to COVID, but other opportunities exist scheduled meeting to discuss
