@@ -1,3 +1,8 @@
+2/3/2021
+* Full team met to discuss plans going forward
+* Added a few more stories to scrum board
+* Began working on SRS documentation
+
 2/2/2021
 * Added stories to scrum board
 * Began assigning some tasks
