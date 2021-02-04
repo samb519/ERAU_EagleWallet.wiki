@@ -5,7 +5,7 @@
 * Emailed the Director of Infrastructure from IT to see if we can have access to the Embry-Riddle login
 
 2/1/2021
-* Base project from repository is successfully set it 
+* Built base project from repository is successfully set it 
     
 1/27/2021
 * Installed android studio
