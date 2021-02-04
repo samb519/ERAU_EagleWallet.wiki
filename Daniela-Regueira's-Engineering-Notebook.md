@@ -1,5 +1,5 @@
 2/3/2021
-* Met with Office of Undergraduate Research
+* Met with Office of Undergraduate Research the group will apply for the Spark Grant
 
 2/2/2021
 * Emailed the Director of Infrastructure from IT to see if we can have access to the Embry-Riddle login
