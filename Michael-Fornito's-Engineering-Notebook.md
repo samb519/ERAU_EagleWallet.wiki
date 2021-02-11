@@ -1,5 +1,5 @@
 Week Of 2/9/2021
-*  Worked on use case diagram and user features/functionalities requirements
+*  Worked on use case diagram and user features/functionalities requirements for SRS
 *  Been reading Android Studio Documentation for start developing the Create Account Page
 
 Week Of 2/2/2021
