@@ -1,4 +1,8 @@
 Week Of 2/2/2021
+*  Worked on use case diagram and user features/functionalities requirements
+*  Been reading Android Studio Documentation for start developing the Create Account Page
+
+Week Of 2/2/2021
 * Began to set up backlog
 * Started designing the wire-frames for all the screens, helps conduct ideas for requirements
 
