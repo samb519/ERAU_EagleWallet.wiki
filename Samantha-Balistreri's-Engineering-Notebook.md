@@ -1,3 +1,6 @@
+2/11/2021
+* Set up Deliverables folder on GitHub and uploaded version 1 of SRS
+
 2/10/2021
 * Continued working on SRS
 * Began thinking about NFC capabiility
