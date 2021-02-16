@@ -1,3 +1,6 @@
+2/15/2021
+* Began researching card emulators
+
 2/11/2021
 * Set up Deliverables folder on GitHub and uploaded version 1 of SRS
 
