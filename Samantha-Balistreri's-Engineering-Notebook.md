@@ -1,3 +1,6 @@
+2/17/2021
+* Worked on SDD
+
 2/15/2021
 * Began researching card emulators
 
