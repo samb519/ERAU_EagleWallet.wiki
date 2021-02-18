@@ -1,11 +1,21 @@
-1/9/2021
+2/17/2021
+* Download OpenVPN
+* Set up VPN config file
+* Access Tyler's Database
+* Begin work on registration/login API
+
+2/12/2021
+* Download Visual Studio
+* Download SSMS
+
+2/9/2021
 * Further define plan
 * Start on simulated backend
 
-1/4/2021
+2/4/2021
 * Examine Embry-Riddle/Duo Login API calls when logging in to mirror in our backend
 
-1/2/2021
+2/2/2021
 * Discussion of overall plan
 * Initial discussions of API's to use
 
