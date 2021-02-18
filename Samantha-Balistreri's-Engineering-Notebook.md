@@ -1,3 +1,6 @@
+2/18/2021
+* Pushed SDD to GitHub
+
 2/17/2021
 * Worked on SDD
 
