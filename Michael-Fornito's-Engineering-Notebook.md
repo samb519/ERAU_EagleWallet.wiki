@@ -1,6 +1,6 @@
 Week Of 2/16/2021
 * Finished Create Account and Add Payment Activity Modules
-* Fixing merge conflicts between all the branches, apparently somehow there was 2 master branches. The front end team was on one master and the back-end team was on the other. Command Used to resolved: git pull origin --main--allow-unrelated-histories
+* Fixing merge conflicts between all the branches, apparently some-how there were 2 master branches. The front-end team was on one master and the back-end team was on the other. Command Used to resolved: git pull origin --main--allow-unrelated-histories
 
 Week Of 2/9/2021
 *  Worked on use case diagram and user features/functionalities requirements for SRS
