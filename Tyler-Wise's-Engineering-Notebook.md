@@ -23,3 +23,11 @@
   *  This includes automatic renewal of the certificates
 * Setup systemd units to keep the API online in case of power outages or application crashes
 * Got a simple build/deployment script setup for the API
+
+
+## 2/16/2021
+* Worked more on networking infrastructure and organization
+
+## 2/17/2021
+* Worked on SDD
+* Got Will setup to begin working on API and DB changes on my network via VPN
