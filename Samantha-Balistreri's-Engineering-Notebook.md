@@ -1,3 +1,7 @@
+2/22/2021
+* Worked on card emulator code
+   * Had issue with Android Studio and GitHub that team will help me with at next meeting
+
 2/18/2021
 * Pushed SDD to GitHub
 
