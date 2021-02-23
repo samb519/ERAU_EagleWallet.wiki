@@ -31,3 +31,9 @@
 ## 2/17/2021
 * Worked on SDD
 * Got Will setup to begin working on API and DB changes on my network via VPN
+
+## 2/18/2021
+* Finished getting the domains setup for the API and the initial security and networking configurations
+
+## 2/22/2021
+* Got stored procedures created for creating users and logging in for the DB
