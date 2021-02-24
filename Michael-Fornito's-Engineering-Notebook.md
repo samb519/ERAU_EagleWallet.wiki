@@ -1,3 +1,9 @@
+Week Of 2/23/2021
+* Worked on the power point presentation for the demo this week
+* Wrote my tasks for Sprint 2 on the Sprint Board
+* Finished Settings Activity Skelton
+* Merged all the branches together for demo day
+
 Week Of 2/16/2021
 * Finished Create Account and Add Payment Activity Modules
 * Cleaned up and worked on the SDD
