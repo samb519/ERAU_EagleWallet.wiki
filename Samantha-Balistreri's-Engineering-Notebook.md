@@ -1,3 +1,6 @@
+2/24/2021
+* Worked on sprint demo slides
+
 2/22/2021
 * Worked on card emulator code
    * Had issue with Android Studio and GitHub that team will help me with at next meeting
