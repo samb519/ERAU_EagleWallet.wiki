@@ -1,1 +1,35 @@
-1/26/2021
+**1/26/2021**
+* Downloaded Android Studio
+* Set up SDK and emulator
+
+**2/2/2021**
+* Helped set up product backlog 
+* Decided what issues we were going to do for sprint1
+* Downloaded common project
+* Researched basics of Android studio development
+
+**2/4/2021**
+* Using Michael's wire frame began development on login page
+* Researched how to use java with buttons in android studio
+
+**2/9/2021**
+* Helped add some requirements to the SRS and cleaned up sections
+* Continued work on login page and started implementing functionality to login button
+
+**2/11/2021**
+* Finished SRS V1
+* Finished login page 
+* Added functionality to login button and started to connect all activities
+
+**2/16/2021**
+* Began research and implementation of bottom navigation activity
+* Worked on human interface section of SDD
+
+**2/18/2021**
+* Finished setting up bottom navigation activity 
+* Started work on home page
+
+**2/23/2021**
+* Finished home page
+* Add my contribution to power point slides for demo 
+* finished payment page
