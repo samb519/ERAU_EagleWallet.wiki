@@ -1,3 +1,19 @@
+2/23/2021
+* Worked on the calendar code
+
+2/18/2021
+* Helped Joe write code skeleton
+
+2/16/2021
+* Discussed design of app navigation
+* Worked on SDD
+
+2/11/2021
+* Spoke about design for code skeleton
+
+2/9/2021
+* Worked on SRS requirements 
+
 2/3/2021
 * Met with Office of Undergraduate Research the group will apply for the Spark Grant
 
