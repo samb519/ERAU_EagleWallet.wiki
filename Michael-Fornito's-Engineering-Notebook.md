@@ -1,5 +1,5 @@
 Week Of 2/23/2021
-* Worked on the power point presentation for the demo this week
+* Worked on the power point presentation for the demo this week (my branch, future plan, demonstration)
 * Wrote my tasks for Sprint 2 on the Sprint Board
 * Finished Settings Activity Skelton
 * Merged all the branches together for demo day
