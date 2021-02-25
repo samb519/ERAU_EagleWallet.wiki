@@ -1,3 +1,16 @@
+2/24/2021
+* Debugging/testing API
+
+2/23/2021
+* Connect API to Database
+* Testing and debugging login/registration methods
+
+2/22/2021
+* Continued work on migrating code
+
+2/18/2021
+* Begin migration of authentication API methods to Eagle Wallet project
+
 2/17/2021
 * Download OpenVPN
 * Set up VPN config file
