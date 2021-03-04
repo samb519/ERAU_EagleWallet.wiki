@@ -1,3 +1,16 @@
+3/4/2021
+* Continued working on card emulator
+
+3/3/2021
+* Worked on card emulator
+
+3/2/2021
+* Worked on SRS v2
+
+2/25/2021
+* Sprint retrospective
+* Sprint planning
+
 2/24/2021
 * Worked on sprint demo slides
 
