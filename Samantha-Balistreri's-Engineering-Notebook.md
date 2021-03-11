@@ -1,3 +1,6 @@
+3/9/2021
+* Worked on version 1 of test plan
+
 3/4/2021
 * Continued working on card emulator
 
