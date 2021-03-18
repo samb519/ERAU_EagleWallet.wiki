@@ -1,3 +1,20 @@
+3/12/2021
+* Expanded POST request operation to integrate further with Login and Registration operations
+
+3/10/2021
+* Settled on using Volley for POST requests in Android
+* Basic POST request operation integrated
+
+3/7/2021
+* Attempted several post request methods
+
+3/2/2021
+* Begin working on POST request integration in Android
+
+2/27/2021
+* V1 of API completed
+* Auth controller and repository
+
 2/24/2021
 * Debugging/testing API
 
