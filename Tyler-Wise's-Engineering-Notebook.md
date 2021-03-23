@@ -37,3 +37,29 @@
 
 ## 2/22/2021
 * Got stored procedures created for creating users and logging in for the DB
+
+## 2/24/2021
+* Started getting email server initialized
+
+## 2/25/2021
+* Finished setting up email server but its not working. Still need to figure out why
+
+## 3/2/2021
+* Did a lot of digging into the email server issues, it looks like Spectrum is blocking self-hosted emails from their home use customers so I will need to put something in AWS for it
+
+## 3/4/2021
+* Developed the framework for payment and integrated it into the database
+
+## 3/9/2021
+* Got all of the database scripts organized into git and finalized structure
+* Integrated the payment framework into the API
+
+## 3/10/2021
+* Worked on the test plan
+
+## 3/11/2021
+* Got my AWS account setup so I can try to setup the email server and began working on the AWS internal setup
+
+## 3/16/2021
+* Kept working on the AWS configuration and worked on getting the initial email configuration built
+
