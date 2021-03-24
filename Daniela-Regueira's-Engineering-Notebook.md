@@ -1,3 +1,32 @@
+3/23/2021
+* Work on demo 2
+
+3/18/2021
+* Get rid of fragments and replace them with activities for skeleton
+
+3/16/2021
+* Try to figure out bug with getActivity()
+
+3/11/2021
+* Changed the choosePayment and createAccountAndPayment to fragments 
+
+3/9/2021
+* Researched why our fragments can't communicate with activities
+
+3/4/2021
+* Picked up scanner at school and gave to Joe
+
+3/2/2021
+* Wrote Discovery Day abstract
+
+2/30/2021
+* Sprint 2 Kickoff
+* Added tasks to complete for Sprint 2 - Update Skeleton, Figure out scanner
+
+2/25/2021
+* Demoed project
+* Retrospective meeting
+
 2/23/2021
 * Worked on the calendar code
 
