@@ -33,3 +33,31 @@
 * Finished home page
 * Add my contribution to power point slides for demo 
 * finished payment page
+
+**2/25/2021**
+* Sprint Demo
+* Had retrospective meeting to discuss preparation for next sprint
+
+**3/2/2021**
+* Start of sprint 2
+* Started working on fixing fragment issue for bottom navigation
+
+**3/4/2021**
+* Continued work on fixing fragment issues ran into a couple of roadblocks with
+
+**3/9/2021**
+* NFC scanner came in over the weekend
+* Switched from fixing fragment issue to configuring and working on NFC scanner
+
+**3/11/2021**
+* continued work on NFC scanner 
+* Started research on configuration options and testing the scanner
+
+**3/18/2021**
+* Created a java program to test scanner
+* Started working on a mock gui to simulate school register with scanner
+
+**3/23/2021**
+* Started work on sprint demo for thursday
+* started work on connecting mock scanner program to backend database
+
