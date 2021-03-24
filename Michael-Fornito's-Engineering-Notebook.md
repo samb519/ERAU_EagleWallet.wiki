@@ -1,6 +1,7 @@
 Week of 3/22/2021
 * Worked on team merge
 * Warning message on create account and login
+* Worked on sprint demo slides
 
 Week of 3/15/2021
 * Will taught me the API for the back-end
