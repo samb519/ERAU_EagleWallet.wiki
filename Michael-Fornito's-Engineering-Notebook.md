@@ -1,3 +1,17 @@
+Week of 3/22/2021
+* Worked on team merge
+* Warning message on create account and login
+
+Week of 3/15/2021
+* Will taught me the API for the back-end
+
+Week of 3/15/2021
+* Family emergency brought my work productivity down
+* Modified XML configuration of the id of the variables for the back-end API to read the incoming GUI data
+
+Week Of 3/1/2021
+* Planned tasks on the sprint board
+
 Week Of 2/23/2021
 * Worked on the power point presentation for the demo this week (my branch, future plan, demonstration)
 * Wrote my tasks for Sprint 2 on the Sprint Board
