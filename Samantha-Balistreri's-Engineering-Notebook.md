@@ -1,3 +1,16 @@
+3/24/2021
+* Updated scrum board
+* Met with team for integration
+
+3/23/2021
+* Created sprint demo slides
+
+3/18/2021
+* Found new example of host-card emulation to try
+
+3/16/2021
+* Still having issues with card emulator
+
 3/9/2021
 * Worked on version 1 of test plan
 
