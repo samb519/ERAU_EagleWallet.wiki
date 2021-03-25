@@ -63,3 +63,5 @@
 ## 3/16/2021
 * Kept working on the AWS configuration and worked on getting the initial email configuration built
 
+## 3/24/2021
+* Worked more on the email server and got all and DNS records in place. For some reason mail is not leaving the EC2 so I need to look into what might be restricting outgoing mail.
