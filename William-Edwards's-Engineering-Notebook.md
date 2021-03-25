@@ -1,3 +1,9 @@
+3/20/2021
+* Added Password and StudentID requirements
+
+3/17/2021
+* Modified API and POST requests to fit format in application forms
+
 3/12/2021
 * Expanded POST request operation to integrate further with Login and Registration operations
 
