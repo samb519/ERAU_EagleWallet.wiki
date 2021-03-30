@@ -1,3 +1,11 @@
+3/30/2021
+* Working on Discovery Day deliverables
+
+3/29/2021
+* Sprint planning
+   * Began discussing who would take each task
+   * Will finalize plan with everyone tomorrow
+
 3/24/2021
 * Updated scrum board
 * Met with team for integration
