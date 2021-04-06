@@ -1,3 +1,7 @@
+4/5/2021
+* Finished and submitted Discovery Day deliverables
+* Helped develop applicaton logo
+
 3/30/2021
 * Working on Discovery Day deliverables
 
