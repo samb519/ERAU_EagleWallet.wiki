@@ -1,3 +1,19 @@
+4/19/2021
+* Presented project at COB showcase
+* Finalized test plan
+
+4/17/2021
+* Met with Daniela for to work on car emulator
+   * Discovered bug with login that had to be fixed
+   * New button on homepage that leads to a new activity that will house emulator
+
+4/14/2021
+* Team asked to participate in COB showcase
+   * Made some small updates to our poster
+
+4/12/2021
+* Meet with team to finalize SRS and SDD
+
 4/5/2021
 * Finished and submitted Discovery Day deliverables
 * Helped develop applicaton logo
