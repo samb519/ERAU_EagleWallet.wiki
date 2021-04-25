@@ -99,5 +99,8 @@
 ## 4/22/2021
 * Finished building the validation system and integrating it with the email
 
-## 4/25/2021
+## 4/24/2021
 * Built and tested the entire credit card CRUD API
+
+## 4/25/2021
+* Built and tested the entire transaction history API
