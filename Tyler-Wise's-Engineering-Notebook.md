@@ -65,3 +65,39 @@
 
 ## 3/24/2021
 * Worked more on the email server and got all and DNS records in place. For some reason mail is not leaving the EC2 so I need to look into what might be restricting outgoing mail.
+
+## 3/25/2021
+* Did more work on the email server. Found out that it was Amazon blocking email traffic. Sent them a request to remove the block
+
+## 3/26/2021
+* Followed up with Amazon on removing the email block
+
+## 3/30/2021
+* Finished configuring sending mail from the email server 
+
+## 4/1/2021
+* Did more testing on all existing configurations and began working on user validation
+
+## 4/6/2021
+* Created mockup HTML for user email validation
+
+## 4/8/2021
+* Worked on sending the email with user validation. Theres something not functional with it including the email file in the build.
+
+## 4/13/2021
+* Finally got the email file included in the build correctly after a lot more work
+
+## 4/15/2021
+* Got the API to send out the validation email. Still needs to be hooked up
+
+## 4/18/2021
+* Reconfigured all of the networking due to having to move servers as a result of an unexplained outage with access to my API
+
+## 4/20/2021
+* Got the Validation API built
+
+## 4/22/2021
+* Finished building the validation system and integrating it with the email
+
+## 4/25/2021
+* Built and tested the entire credit card CRUD API
