@@ -1,3 +1,22 @@
+4/19/2021
+* Presented project at COB showcase
+* Finalized test plan
+
+4/17/2021
+* Met with Sam to work on card emulator page and functionality
+
+4/12/2021
+* Worked on the final SRS and SDD documents
+
+4/05/2021
+* Worked with hardware(scanner)
+
+3/30/2021
+* Worked on Discovery Day deliverables
+
+3/25/2021
+* Integrated branches of github
+
 3/23/2021
 * Work on demo 2
 
