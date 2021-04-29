@@ -61,3 +61,39 @@
 * Started work on sprint demo for thursday
 * started work on connecting mock scanner program to backend database
 
+**3/25/2021**
+* Sprint 2 Demo
+* Retrospective meeting
+
+**3/30/2021**
+* Sprint 3 kickoff
+* Continued work on creating mock register
+
+**4/1/2021**
+* continued work on mock register
+* Worked on test plan v2
+
+**4/6/2021**
+* Finished up mock register
+* Switched to supporting other tasks that needed help
+
+**4/8/2021**
+* Worked on sds Final
+* Worked on srs Final
+
+
+**4/13/2021**
+* Assisted Daniella and sam with card emulation
+
+**4/15/2021**
+* Was in the process of moving wasn't able to do much
+
+**4/20/2021**
+* 
+
+**4/22/2021**
+* assisted with final integration of front end to back end
+
+**4/27/2021**
+* Worked on final presentation for final demo
+
