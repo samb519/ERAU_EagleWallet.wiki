@@ -1,4 +1,3 @@
-# EAGLE WALLET
 ![](https://erau.studentaidcalculator.com/di-custom1.sepng)
 
 **Video:** https://www.youtube.com/watch?v=Y7g2iNrWVIA
