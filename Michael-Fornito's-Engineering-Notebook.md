@@ -1,9 +1,9 @@
 Week of 4/26/2021
-*Finished up home-screen for Will's API
-*Finished up logout button
-*Fixed icons throughout the GUI
-*Finished up settings for Will's API
-*Finished up payment history for Will's API
+* Finished up home-screen for Will's API
+* Finished up logout button
+* Fixed icons throughout the GUI
+* Finished up settings for Will's API
+* Finished up payment history for Will's API
 
 Week of 4/19/2021
 * Worked on discovery day poster session
