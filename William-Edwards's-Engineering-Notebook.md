@@ -1,3 +1,29 @@
+4/28/2021
+* Data movement final debugging
+
+4/27/2021
+* Connected and implemented balances endpoint
+
+4/26/2021
+* Used Android intents for data movement
+* Adjusted endpoints to make multiple calls at once
+
+4/23/2021
+* Debugging transaction endpoints
+* Attempt data movement between classes in Android
+
+4/21/2021
+* Debugging card endpoints
+
+4/20/2021
+* Further work on connecting endpoints to Android App
+
+4/10/2021
+* Began transactions and balances API
+
+4/7/2021
+* Began work on card API
+
 3/20/2021
 * Added Password and StudentID requirements
 
